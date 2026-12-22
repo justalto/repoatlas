@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ra-grad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="55%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="ra-node" x1="20" y1="16" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#0B0E17" stroke="url(#ra-grad)" stroke-width="2.5" />
+  <circle cx="32" cy="32" r="18" stroke="url(#ra-grad)" stroke-width="2" stroke-opacity="0.45" />
+  <path d="M32 14L47 26L41 44H23L17 26L32 14Z" stroke="url(#ra-grad)" stroke-width="2" stroke-linejoin="round" fill="url(#ra-grad)" fill-opacity="0.1" />
+  <path d="M32 14V32M47 26L32 32M41 44L32 32M23 44L32 32M17 26L32 32" stroke="#94A3B8" stroke-width="1.5" stroke-opacity="0.55" />
+  <circle cx="32" cy="14" r="3.4" fill="url(#ra-node)" />
+  <circle cx="47" cy="26" r="2.8" fill="#38BDF8" />
+  <circle cx="41" cy="44" r="2.8" fill="#8B5CF6" />
+  <circle cx="23" cy="44" r="2.8" fill="#6366F1" />
+  <circle cx="17" cy="26" r="2.8" fill="#38BDF8" />
+  <circle cx="32" cy="32" r="4.5" fill="url(#ra-grad)" stroke="#0B0E17" stroke-width="1.8" />
+</svg>
